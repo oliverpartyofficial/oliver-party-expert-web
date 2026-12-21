@@ -13,13 +13,13 @@ const EVENT_TYPE_ES: Record<EventType, string> = {
 
 const SERVICE_ES: Record<ServiceId, string> = {
   dj: "DJ y sonido",
-  lighting: "Iluminación y efectos",
+  lighting: "Efectos y complementos",
   "food-trucks": "Food trucks",
   crepes: "Creperie",
   "ice-cream": "Carrito de helados",
   photobooth: "Fotomatón",
   neons: "Neones y letras LOVE",
-  furniture: "Mobiliario chill-out",
+  furniture: "Mobiliario",
   popcorn: "Palomitas y algodón",
   "beer-tricycle": "Triciclo de cerveza",
 };
